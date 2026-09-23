@@ -91,12 +91,16 @@
                 "request": "launch",
                 "name": "debug: syncthingtray-debug-qt6: qt-widgets",
                 "program": "${env:BUILD_DIR}/syncthingtray/debug-qt6/syncthingtray/tray/syncthingtray-devel",
-                "args": ["qt-widgets-gui"],
+                "args": ["qt-widgets-gui", "--new-instance"],
                 "cwd": "${env:BUILD_DIR}/syncthingtray/debug-qt6/syncthingtray/tray",
                 "setupCommands": [
                     {"text": "-enable-pretty-printing", "ignoreFailures": true},
                     {"text": "source ${workspaceFolder:subdirs}/.gdbinit"},
-                ]
+                ],
+                "windows": {
+                    "program": "${env:BUILD_DIR}/syncthingtray/debug-qt6/bin/syncthingtray-devel",
+                    "cwd": "${env:BUILD_DIR}/syncthingtray/debug-qt6/bin"
+                }
             },
             {
                 "type": "cppdbg",
