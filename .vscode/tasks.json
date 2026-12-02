@@ -163,8 +163,14 @@
         },
         {
             "type": "shell",
-            "label": "run stt: debug-kde: qt-quick",
-            "command": "cd \"${env:BUILD_DIR}/syncthingtray/debug-kde/syncthingtray/tray\"; ./syncthingtray-devel qt-quick-gui",
+            "label": "run stt: debug-kde: qt-quick: desktop",
+            "command": "cd \"${env:BUILD_DIR}/syncthingtray/debug-kde/syncthingtray/tray\"; ./syncthingtray-devel qt-quick-gui --mode desktop",
+            "group": "build"
+        },
+        {
+            "type": "shell",
+            "label": "run stt: debug-kde: qt-quick: app",
+            "command": "cd \"${env:BUILD_DIR}/syncthingtray/debug-kde/syncthingtray/tray\"; ./syncthingtray-devel qt-quick-gui --mode app",
             "group": "build"
         },
         {
